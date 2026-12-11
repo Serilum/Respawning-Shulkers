@@ -1,6 +1,6 @@
 package com.serilum.respawningshulkers.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.respawningshulkers.util.Reference;
 
 import java.util.Arrays;

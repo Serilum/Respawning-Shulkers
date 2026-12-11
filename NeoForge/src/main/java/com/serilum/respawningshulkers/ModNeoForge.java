@@ -1,7 +1,7 @@
 package com.serilum.respawningshulkers;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.respawningshulkers.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.respawningshulkers.neoforge.events.NeoForgeShulkerEvent;
 import com.serilum.respawningshulkers.util.Reference;
