@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "respawningshulkers",
-  "version": "4.3",
+  "version": "4.4",
 
   "name": "Respawning Shulkers",
   "description": "Shulkers will respawn on their death location after a configurable delay to make them more sustainable.",
@@ -17,19 +17,22 @@
 
   "environment": "*",
   "entrypoints": { "main": [ "com.serilum.respawningshulkers.ModFabric" ], "modmenu": [ "com.serilum.respawningshulkers.fabric.config.IntegrateModMenu" ] },
+  "mixins": [
+    "respawningshulkers.mixins.json"
+  ],
 
   "depends": {
     "fabricloader": ">=0.12.5",
     "fabric": "*",
     "minecraft": ">=1.20",
     "java": ">=17",
-    "collective": ">=8.40"
+    "collective": ">=9.8"
   },
 
   "custom": {
     "modmenu": {
       "links": {
-        "Donate <3" : "https://serilum.com/donate"
+        "❤ Patreon" : "https://link.serilum.com/patreon"
       }
     }
   },
@@ -41,11 +44,10 @@
 	  "If you would like to contribute too, check out https://serilum.com/donate",
 	  " ",
 	  "Membership sponsors:",
-	  " Andrean Olgo",
-	  " AnyankaT",
 	  " aternosorg",
 	  " Cherriesaurus",
 	  " Linda Jansen",
+	  " losivart",
 	  " MWS",
 	  " Tyler Behl"
   ]
