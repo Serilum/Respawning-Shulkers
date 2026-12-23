@@ -12,6 +12,7 @@ public class ConfigHandler extends DuskConfig {
 
 	@Entry(min = 1, max = 72000) public static int timeInTicksToRespawn = 1200;
 	@Entry public static boolean shulkersFromSpawnersDoNotRespawn = true;
+	@Entry public static boolean shulkersFromDuplicationDoNotRespawn = true;
 
 	public static void initConfig() {
 		configMetaData.put("timeInTicksToRespawn", Arrays.asList(
@@ -19,6 +20,9 @@ public class ConfigHandler extends DuskConfig {
 		));
 		configMetaData.put("shulkersFromSpawnersDoNotRespawn", Arrays.asList(
 			"If enabled, shulkers which spawn from (modded) spawners will not be respawned after a death."
+		));
+		configMetaData.put("shulkersFromDuplicationDoNotRespawn", Arrays.asList(
+			"If enabled, shulkers created by a shulker bullet duplicating a shulker will not be respawned after a death."
 		));
 
 		DuskConfig.init(Reference.NAME, Reference.MOD_ID, ConfigHandler.class);
