@@ -3,6 +3,7 @@ package com.serilum.respawningshulkers.events;
 import com.natamus.collective.functions.HashMapFunctions;
 import com.natamus.collective.util.CollectiveReference;
 import com.serilum.respawningshulkers.config.ConfigHandler;
+import com.serilum.respawningshulkers.util.Reference;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.damagesource.DamageSource;
@@ -49,6 +50,12 @@ public class ShulkerEvent {
 		Set<String> tags = entity.entityTags();
 		if (tags.contains(CollectiveReference.MOD_ID + ".fromspawner")) {
 			if (ConfigHandler.shulkersFromSpawnersDoNotRespawn) {
+				return;
+			}
+		}
+
+		if (tags.contains(Reference.MOD_ID + ".duplicated")) {
+			if (ConfigHandler.shulkersFromDuplicationDoNotRespawn) {
 				return;
 			}
 		}
